@@ -1,0 +1,40 @@
+{
+  "base": "https://cdn.jsdelivr.net/gh/TheBestAlice/odyssey-legend-assets@main/",
+  "wonders": {
+    "银心一号": "scenes/wonders/silver-core-one.webp",
+    "避风港": "scenes/wonders/haven.webp",
+    "母音": "scenes/wonders/mother-tone.webp",
+    "戴森云": "scenes/wonders/dyson-cloud.webp",
+    "绩效塔": "scenes/wonders/kpi-tower.webp",
+    "空心恒星": "scenes/wonders/hollow-star.webp",
+    "空间裂痕": "scenes/wonders/spatial-rift.webp"
+  },
+  "types": {
+    "类地星": "scenes/types/terrestrial.webp",
+    "海洋星": "scenes/types/ocean.webp",
+    "丛林星": "scenes/types/jungle.webp",
+    "沙漠星": "scenes/types/desert.webp",
+    "冰封星": "scenes/types/frozen.webp",
+    "沼泽星": "scenes/types/swamp.webp",
+    "甲烷星": "scenes/types/methane.webp",
+    "废土星": "scenes/types/wasteland.webp",
+    "工业星": "scenes/types/industrial.webp",
+    "潮汐锁定星": "scenes/types/tidally-locked.webp",
+    "气态巨星": "scenes/types/gas-giant.webp",
+    "毒气星": "scenes/types/toxic.webp",
+    "荒岩星": "scenes/types/barren.webp",
+    "熔岩星": "scenes/types/lava.webp",
+    "流浪行星": "scenes/types/rogue.webp",
+    "巢都星": "scenes/types/hive.webp",
+    "水晶星": "scenes/types/crystal.webp",
+    "菌毯星": "scenes/types/mycelium.webp",
+    "人造世界": "scenes/types/artificial.webp",
+    "小行星带": "scenes/types/asteroid-belt.webp",
+    "残骸带": "scenes/types/debris-field.webp"
+  },
+  "places": {
+    "深蓝三星_潮母_潮母海沟城": "scenes/places/tide-trench.webp",
+    "新伊甸星区_新伊甸_新伊甸": "scenes/places/new-eden.webp",
+    "皇座星区_皇座_底巢灰市": "scenes/places/underhive-market.webp"
+  }
+}
